@@ -3,7 +3,7 @@
 Proyecto final de la materia **Desarrollo de Aplicaciones Web en la Nube y Móviles**
 **Equipo:** Pulso Digital · **Profesor:** Mtro. Zeus Cobián · **Calendario:** 2026B · CUCEI, Universidad de Guadalajara
 
-- **Aplicación desplegada (Vercel):** LINK_DE_VERCEL
+- **Aplicación desplegada (Vercel):** https://medicita-pulso-digital.vercel.app
 - **Repositorio:** https://github.com/Patricia-36020/medicita-pulso-digital
 
 ---
