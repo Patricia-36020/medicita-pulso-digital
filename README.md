@@ -115,4 +115,7 @@ npm run build
 ## 📝 Conclusiones del equipo
 Con este proyecto aplicamos todo lo que vimos en el semestre: componentes de React, navegación con React Router, formularios con validaciones, manejo de estado y persistencia con LocalStorage, control de versiones con GitHub y despliegue en Vercel. La IA nos ayudó a planear la aplicación y a construirla más rápido, pero también nos dimos cuenta de que hay que revisar lo que genera, comparar contra los requisitos y probar cada flujo, porque en la primera versión faltaban varias funciones que el prompt pedía. Trabajar con un repositorio compartido nos permitió llevar un historial claro de los avances de cada integrante.
 
+### CONCLUSION VALERIA PINEDA
+Este proyecto me sirvio para poder desarrollar en conjunto con la IA una aplicación en poco tiempo y con ciertos prompts, a pesar de haberse realziado la mayoria de la app con IA, es fundamental entendedr coomo funciona y lo que hay en el trasfondo de la aplicación, de eso se trata usar la IA para desarrollar y codificar, aunque lo haga todo debemos saber como y funciona y para que sirve cada cosa, y este proeycto me deja de muchas enseañanzas.
+
 > Proyecto académico. Todos los médicos, pacientes y datos de contacto son ficticios.
