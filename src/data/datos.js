@@ -35,6 +35,7 @@ export const medicosIniciales = [
   { id: "m8", nombre: "Dr. Ricardo Flores Ibarra", especialidad: "oftalmologia", dias: "Lunes, miércoles y viernes", horarios: manana, consultorio: "330", telefono: "33 1000 0330", correo: "ricardo.flores@medicita.mx", descripcion: "Examen de la vista, graduación de lentes y detección de glaucoma." },
   { id: "m9", nombre: "Dra. Fernanda Aguilar Cruz", especialidad: "traumatologia", dias: "Martes a sábado", horarios: [...manana, ...tarde], consultorio: "340", telefono: "33 1000 0340", correo: "fernanda.aguilar@medicita.mx", descripcion: "Atención de esguinces, fracturas, dolor de rodilla y lesiones deportivas." },
   { id: "m10", nombre: "Dr. Jorge Salinas Mora", especialidad: "odontologia", dias: "Lunes a sábado", horarios: [...manana, ...tarde], consultorio: "110", telefono: "33 1000 0110", correo: "jorge.salinas@medicita.mx", descripcion: "Limpiezas dentales, resinas, extracciones y revisión general." },
+  { id: "m11", nombre: "Dr. Miguel Ángel Ramos Ortega", especialidad: "traumatologia", dias: "Lunes a viernes", horarios: tarde, consultorio: "341", telefono: "33 1000 0341", correo: "miguel.ramos@medicita.mx", descripcion: "Rehabilitación de lesiones, dolor de espalda y seguimiento de fracturas."},
 ];
 
 export const pacientesIniciales = [
